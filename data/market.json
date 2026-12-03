@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-02T16:53:49.929Z",
- "nasdaq1d": -0.54,
- "nasdaqMonth": 0.76,
- "sp1d": 0.04,
+ "asOf": "2026-12-03T15:16:10.945Z",
+ "nasdaq1d": -0.27,
+ "nasdaqMonth": 0.59,
+ "sp1d": -0.45,
  "headline": "Nasdaq's worst day since June as AI spending fears bite",
  "sources": [
   "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-131609630.html",
@@ -11,97 +11,97 @@
  ],
  "refs": {
   "NVDA": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 150.49,
    "month": 152.55,
    "year": 186.5
   },
   "AMD": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 424.54,
    "month": 427.78,
    "year": 214.16
   },
   "AVGO": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 312.34,
    "month": 324.3,
    "year": 346.1
   },
   "INTC": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 57.4,
    "month": 59.2,
    "year": 36.9
   },
   "TSM": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 353.34,
    "month": 365.37,
    "year": 303.89
   },
   "MU": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 646.95,
    "month": 690.46,
    "year": 285.41
   },
   "MSFT": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 492.85,
    "month": 487.2,
    "year": 483.62
   },
   "GOOGL": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 274.96,
    "month": 295.16,
    "year": 313
   },
   "AMZN": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 254.12,
    "month": 258.74,
    "year": 230.82
   },
   "META": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 628.96,
    "month": 633.47,
    "year": 660.09
   },
   "ORCL": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 107.13,
    "month": 110.44,
    "year": 194.91
   },
   "CRWV": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 44.15,
    "month": 47.96,
    "year": 71.61
   },
   "NBIS": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 89.46,
    "month": 95.33,
    "year": 83.705
   },
   "9984.T": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 2984.5,
    "month": 3089,
    "year": 4400
   },
   "SPCX": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 132.63,
    "month": 137.92,
    "year": null
   },
   "^IXIC": {
-   "day": "2026-12-02",
+   "day": "2026-12-03",
    "week": 24129.5,
    "month": 24479.208,
    "year": 23241.991
