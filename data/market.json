@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-19T00:54:01.922Z",
- "nasdaq1d": 1.92,
- "nasdaqMonth": 1.67,
- "sp1d": 1.46,
+ "asOf": "2026-12-21T21:16:17.539Z",
+ "nasdaq1d": 0.52,
+ "nasdaqMonth": 2.2,
+ "sp1d": 0.66,
  "headline": "Nasdaq's worst day since June as AI spending fears bite",
  "sources": [
   "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-131609630.html",
@@ -11,86 +11,86 @@
  ],
  "refs": {
   "NVDA": {
-   "day": "2026-12-18",
-   "week": 127.53,
+   "day": "2026-12-21",
+   "week": 141.22,
    "month": 152.55,
    "year": 186.5
   },
   "AMD": {
-   "day": "2026-12-18",
-   "week": 420.28,
+   "day": "2026-12-21",
+   "week": 512.84,
    "month": 427.78,
    "year": 214.16
   },
   "AVGO": {
-   "day": "2026-12-18",
-   "week": 350.8,
+   "day": "2026-12-21",
+   "week": 391.05,
    "month": 324.3,
    "year": 346.1
   },
   "INTC": {
-   "day": "2026-12-18",
-   "week": 54.65,
+   "day": "2026-12-21",
+   "week": 58.8,
    "month": 59.2,
    "year": 36.9
   },
   "TSM": {
-   "day": "2026-12-18",
-   "week": 330.97,
+   "day": "2026-12-21",
+   "week": 355.06,
    "month": 365.37,
    "year": 303.89
   },
   "MU": {
-   "day": "2026-12-18",
-   "week": 756.75,
+   "day": "2026-12-21",
+   "week": 806.37,
    "month": 690.46,
    "year": 285.41
   },
   "MSFT": {
-   "day": "2026-12-18",
-   "week": 439.91,
+   "day": "2026-12-21",
+   "week": 452.15,
    "month": 487.2,
    "year": 483.62
   },
   "GOOGL": {
-   "day": "2026-12-18",
-   "week": 268.85,
+   "day": "2026-12-21",
+   "week": 282.49,
    "month": 295.16,
    "year": 313
   },
   "AMZN": {
-   "day": "2026-12-18",
-   "week": 252.39,
+   "day": "2026-12-21",
+   "week": 264.38,
    "month": 258.74,
    "year": 230.82
   },
   "META": {
-   "day": "2026-12-18",
-   "week": 687.34,
+   "day": "2026-12-21",
+   "week": 712.46,
    "month": 633.47,
    "year": 660.09
   },
   "ORCL": {
-   "day": "2026-12-18",
-   "week": 97.18,
+   "day": "2026-12-21",
+   "week": 120.46,
    "month": 110.44,
    "year": 194.91
   },
   "CRWV": {
-   "day": "2026-12-18",
-   "week": 40.75,
+   "day": "2026-12-21",
+   "week": 55.51,
    "month": 47.96,
    "year": 71.61
   },
   "NBIS": {
-   "day": "2026-12-18",
-   "week": 84.29,
+   "day": "2026-12-21",
+   "week": 106.17,
    "month": 95.33,
    "year": 83.705
   },
   "9984.T": {
-   "day": "2026-12-18",
-   "week": 3318,
+   "day": "2026-12-21",
+   "week": 4229,
    "month": 3089,
    "year": 4400
   },
@@ -101,8 +101,8 @@
    "year": null
   },
   "^IXIC": {
-   "day": "2026-12-18",
-   "week": 23587.962,
+   "day": "2026-12-21",
+   "week": 24888.179,
    "month": 24479.208,
    "year": 23241.991
   }
