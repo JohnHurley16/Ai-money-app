@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-22T19:36:37.425Z",
- "nasdaq1d": -1.21,
- "nasdaqMonth": 0.96,
- "sp1d": -0.57,
+ "asOf": "2026-12-22T19:47:27.672Z",
+ "nasdaq1d": -1.24,
+ "nasdaqMonth": 0.94,
+ "sp1d": -0.59,
  "headline": "Nasdaq's worst day since June as AI spending fears bite",
  "sources": [
   "https://finance.yahoo.com/markets/live/stock-market-today-friday-october-30-dow-sp-500-nasdaq-amazon-intel-131609630.html",
@@ -101,7 +101,7 @@
    "year": 135
   },
   "^IXIC": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "week": 24888.179,
    "month": 24479.208,
    "year": 23241.991
