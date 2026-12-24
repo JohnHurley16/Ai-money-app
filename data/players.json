@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T19:21:50.692Z",
+ "asOf": "2026-12-24T23:40:00.211Z",
  "items": [
   {
    "id": "nvda",
@@ -279,17 +279,17 @@
    "name": "SoftBank Group",
    "ticker": "9984.T",
    "public": true,
-   "value": 159003323865,
+   "value": 158973866076,
    "valueLabel": "$159B",
    "valueKind": "market cap",
    "valueDate": "2026-12-24",
    "price": 4517,
-   "chg1d": 1.99,
+   "chg1d": 0,
    "chg1w": 6.81,
    "chgYtd": 2.66,
    "prevValue": null,
    "prevValueDate": null,
-   "note": "Quote Dec 24, 1:30 AM ET from CNBC.",
+   "note": "Quote Dec 23, 7:00 PM ET from CNBC.",
    "source": "https://www.cnbc.com/quotes/9984-JP",
    "sourceName": "CNBC",
    "shares": 5699056483,
