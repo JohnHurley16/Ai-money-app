@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T22:55:07.620Z",
+ "asOf": "2026-12-28T23:09:53.818Z",
  "items": [
   {
    "id": "nvda",
@@ -279,7 +279,7 @@
    "name": "SoftBank Group",
    "ticker": "9984.T",
    "public": true,
-   "value": 151837071193,
+   "value": 151874407413,
    "valueLabel": "$152B",
    "valueKind": "market cap",
    "valueDate": "2026-12-28",
